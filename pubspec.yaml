@@ -1,0 +1,23 @@
+name: maps_scraper_app
+description: Internet-only Flutter map scanner (OpenStreetMap + Overture + live Google Maps scraping) with live scanning UI and data recording.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Internet-only map tiles (OpenStreetMap) + markers; no offline packages.
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  http: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
